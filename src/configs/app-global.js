@@ -1,5 +1,5 @@
 export const PROJECT_NAME = 'The Glorious Hair Studio';
-export const BASE_URL = 'https://suitable-hotpink-squid-63.hostingersite.com';
+export const BASE_URL = 'https://backend.theglorioushairstudio.com';
 export const WEBSITE_URL = 'https://theglorioushairstudio.com';
 export const api_url = BASE_URL + '/api/v1/';
 export const api_url_admin = BASE_URL + '/api/v1/dashboard/admin/';

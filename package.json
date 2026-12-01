@@ -59,7 +59,7 @@
     "build": "node update-build.js && NODE_OPTIONS=--max-old-space-size=4096 vite build",
     "preview": "vite preview"
   },
-  "buildDate": 1796113590598,
+  "buildDate": 1796116005487,
   "browserslist": {
     "production": [
       ">0.2%",
